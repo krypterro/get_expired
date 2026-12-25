@@ -1,0 +1,22 @@
+[project]
+name = "get-expired"
+version = "0.1.0"
+description = "Fetch recently expired and soon-to-expire / auction domain lists from multiple providers"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.1",
+    "python-dotenv>=1.2.2",
+    "dnspython>=2.7.0",
+]
+
+[project.scripts]
+get-expired = "get_expired.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.11,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
